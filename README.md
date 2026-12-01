@@ -36,9 +36,9 @@ cs student in new york. i work with coding agents to find bugs in open source pr
       a 16-bit cpu, an assembler and the logic gates underneath, built from the bottom up in c. the only part it takes for granted is a nand gate.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/icon-sulfur.svg" width="40" height="40" alt=""><br>
-      <b><a href="https://github.com/k0nnect/sulfur">sulfur</a></b><br>
-      a small java decompiler and bytecode viewer. drop in a jar and browse its classes.
+      <img src="assets/icon-moth.svg" width="40" height="40" alt=""><br>
+      <b><a href="https://github.com/k0nnect/moth">moth</a></b><br>
+      a memory scanner for windows games running under crossover on apple silicon, in ocaml and c++. type the number you see on screen and it searches every way that number could be stored. the engine and window work; the rest is unfinished.
     </td>
   </tr>
 </table>
