@@ -38,7 +38,7 @@ cs student in new york. i work with coding agents to find bugs in open source pr
     <td width="50%" valign="top">
       <img src="assets/icon-moth.svg" width="40" height="40" alt=""><br>
       <b><a href="https://github.com/k0nnect/moth">moth</a></b><br>
-      a memory scanner for windows games running under crossover on apple silicon, in ocaml and c++.
+      a memory scanner for windows games running under crossover on apple silicon, in ocaml and c++. type the number you see on screen and it searches every way that number could be stored.
     </td>
   </tr>
 </table>
