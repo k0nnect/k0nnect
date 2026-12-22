@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="chris j. Four pull requests merged upstream in 2026: pwndbg #4221, sentence-transformers #4445, osv-scanner #3335 and prophet #2793.">
+  <img src="assets/hero-light.svg" width="100%" alt="chris j. Four pull requests merged upstream in 2026: sentence-transformers #4445, osv-scanner #3335, prophet #2793 and mcp-scanner #396.">
 </picture>
 
 cs student in new york. i work with coding agents to find bugs in open source projects and get the fixes merged, and i build small tools around reverse engineering and security.
@@ -12,7 +12,7 @@ cs student in new york. i work with coding agents to find bugs in open source pr
 | [prophet](https://github.com/meta/prophet) | 20k | forecasts no longer land in 1970 when the date column is integers | [#2793](https://github.com/meta/prophet/pull/2793) |
 | [sentence-transformers](https://github.com/huggingface/sentence-transformers) | 19k | evaluators with different settings no longer write into the same results file | [#4445](https://github.com/huggingface/sentence-transformers/pull/4445) |
 | [osv-scanner](https://github.com/google/osv-scanner) | 11k | github annotations no longer show another package's fixed version | [#3335](https://github.com/google/osv-scanner/pull/3335) |
-| [pwndbg](https://github.com/pwndbg/pwndbg) | 11k | the lldb backend now respects the run-args you configured | [#4221](https://github.com/pwndbg/pwndbg/pull/4221) |
+| [mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) | 1.1k | reports filtered to safe items no longer include ones with findings | [#396](https://github.com/cisco-ai-defense/mcp-scanner/pull/396) |
 
 ### things i made
 
